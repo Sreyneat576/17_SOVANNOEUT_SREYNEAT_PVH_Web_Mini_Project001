@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+/* ===== COMPONENTS ===== */
+@layer components {
+  /* Card Component */
+  /* .navbar {
+    @apply bg-[#17254E] h-[50px] w-full flex items-center justify-between px-4;
+  } */
+}
